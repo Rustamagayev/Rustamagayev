@@ -76,4 +76,4 @@ Azerbaijani · Russian · English
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/%D1%80%D1%83%D1%81%D1%82%D0%B0%D0%BC-%D0%B0-3b898a1b6/) · rustamagayev@yahoo.com
+[LinkedIn](https://www.linkedin.com/in/%D1%80%D1%83%D1%81%D1%82%D0%B0%D0%BC-%D0%B0-3b898a1b6/)
